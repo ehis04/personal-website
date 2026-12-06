@@ -353,6 +353,8 @@ export const papers: Paper[] = [
     tags: ["Software engineering", "Remote work", "Literature review"],
     pdf: "/papers/remote-hybrid-work-software-engineering.pdf",
     cover: "/papers/remote-hybrid-work-cover.webp",
+    ssrnUrl: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7751341",
+    doi: "10.2139/ssrn.7751341",
     status: "Read the paper",
   },
   {
